@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use PanClip in your work, please cite it using the metadata below."
+type: software
+title: "PanClip"
+abstract: >-
+  PanClip is a clipboard Model Context Protocol server for people and their coding agents, used to save, tag and find snippets across sessions.
+authors:
+  - family-names: Kougkas
+    given-names: Anthony
+    orcid: "https://orcid.org/0000-0003-3943-663X"
+    affiliation: PanStudio
+  - name: PanStudio
+    website: "https://github.com/PanStudio"
+contact:
+  - family-names: Kougkas
+    given-names: Anthony
+    orcid: "https://orcid.org/0000-0003-3943-663X"
+    affiliation: PanStudio
+repository-code: "https://github.com/PanStudio/panclip"
+url: "https://pypi.org/project/panclip/"
+license: Apache-2.0
+version: "1.0.0"
+keywords:
+  - "clipboard"
+  - "Model Context Protocol"
+  - "AI agents"
