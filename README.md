@@ -151,18 +151,23 @@ Contributions welcome! This aims to be a reference implementation for MCP server
 
 **Anthony Kougkas**
 - GitHub: [@akougkas](https://github.com/akougkas)
-- Website: [akougkas.io](https://akougkas.io)
 - Issues: [github.com/PanStudio/panclip/issues](https://github.com/PanStudio/panclip/issues)
 - Security reports: [private vulnerability reporting](https://github.com/PanStudio/panclip/security/advisories/new)
+
+## Citing
+
+To cite PanClip in your work, use GitHub's **Cite this repository** button on [the repository page](https://github.com/PanStudio/panclip). It gives APA and BibTeX entries from the repository's `CITATION.cff`.
 
 ## License
 
 Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
-Copyright 2025-2026 PanStudio
+Copyright 2025-2026 Anthony Kougkas
 
 ## Acknowledgments
 
 - [Model Context Protocol](https://modelcontextprotocol.io) by Anthropic
 - [LanceDB](https://lancedb.com) for vector storage
 - [LiteLLM](https://litellm.ai) for universal AI support
+
+Part of PanStudio. Questions: contact@pancode.dev
