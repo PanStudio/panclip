@@ -46,6 +46,14 @@ jobs:
       - name: Install uv
         uses: astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e # v6
 
+      - name: CITATION.cff matches the release version
+        run: |
+          version=$(python3 -c 'import tomllib; print(tomllib.load(open("pyproject.toml", "rb"))["project"]["version"])')
+          grep -qx "version: \"${version}\"" CITATION.cff || {
+            echo "::error::set version and date-released in CITATION.cff for ${version}"
+            exit 1
+          }
+
       - name: Build sdist and wheel
         run: uv build
 
