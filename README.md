@@ -4,7 +4,7 @@ A clipboard MCP server for you and your coding agent: save, tag and find snippet
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![MCP Protocol](https://img.shields.io/badge/MCP-2026--07--28%20%2B%20legacy-orange.svg)](https://modelcontextprotocol.io)
-[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://github.com/PanStudio/panclip/blob/main/LICENSE)
 
 ## Why PanClip?
 
@@ -26,7 +26,7 @@ You need [uv](https://docs.astral.sh/uv/). The first launch downloads PanClip an
 dependencies, which can take a minute; run this once so your agent does not wait for it:
 
 ```bash
-uvx --from panclip==2.0.0 panclip --help
+uvx --from panclip==2.0.1 panclip --help
 ```
 
 **Claude Code**
@@ -43,7 +43,7 @@ codex plugin marketplace add PanStudio/panclip
 codex plugin add panclip@panclip
 ```
 
-**PanCode**, from a checkout of this repository: see the [plugin page](pancode/README.md).
+**PanCode**, from a checkout of this repository: see the [plugin page](https://github.com/PanStudio/panclip/blob/main/pancode/README.md).
 
 **Any other MCP client**
 
@@ -52,14 +52,14 @@ codex plugin add panclip@panclip
   "mcpServers": {
     "panclip": {
       "command": "uvx",
-      "args": ["--from", "panclip==2.0.0", "panclip"]
+      "args": ["--from", "panclip==2.0.1", "panclip"]
     }
   }
 }
 ```
 
 Upgrading from 1.0.0? It kept clips in `.panclip/` under each launch directory. 2.0.0 does not
-read those stores; see the [changelog](CHANGELOG.md).
+read those stores; see the [changelog](https://github.com/PanStudio/panclip/blob/main/CHANGELOG.md).
 
 ### For Development
 
@@ -98,7 +98,7 @@ Failures are tool errors (`isError`) with a recovery hint and never repeat the a
 
 PanClip is configured by environment variables and two flags; it reads no config file and
 no `.env` file. Put variables in the `env` block of your MCP client's server entry.
-[`.env.example`](.env.example) lists them all with their defaults.
+[`.env.example`](https://github.com/PanStudio/panclip/blob/main/.env.example) lists them all with their defaults.
 
 | Setting | Default | Meaning |
 | --- | --- | --- |
@@ -114,7 +114,7 @@ no `.env` file. Put variables in the `env` block of your MCP client's server ent
 | `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `GOOGLE_API_KEY`, `COHERE_API_KEY`, `GROQ_API_KEY` | unset | Read only when cloud use is allowed |
 
 ```bash
-claude mcp add panclip --env PANCLIP_MAX_AGE_DAYS=90 -- uvx --from panclip==2.0.0 panclip
+claude mcp add panclip --env PANCLIP_MAX_AGE_DAYS=90 -- uvx --from panclip==2.0.1 panclip
 ```
 
 ### Providers and privacy
@@ -185,7 +185,7 @@ To cite PanClip in your work, use GitHub's **Cite this repository** button on [t
 
 ## License
 
-Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+Apache License 2.0. See [LICENSE](https://github.com/PanStudio/panclip/blob/main/LICENSE) and [NOTICE](https://github.com/PanStudio/panclip/blob/main/NOTICE).
 
 Copyright 2025-2026 Anthony Kougkas
 
