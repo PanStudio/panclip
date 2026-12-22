@@ -1,6 +1,6 @@
-# PanClip MCP Server
+# PanClip
 
-Give AI agents persistent memory with intelligent clipboard management.
+A clipboard MCP server for you and your coding agent: save, tag and find snippets across sessions.
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![MCP Protocol](https://img.shields.io/badge/MCP-2026--07--28%20%2B%20legacy-orange.svg)](https://modelcontextprotocol.io)
@@ -8,9 +8,7 @@ Give AI agents persistent memory with intelligent clipboard management.
 
 ## Why PanClip?
 
-When working with AI agents like Claude, context is lost between conversations. Code snippets, configurations, and solutions disappear. PanClip solves this by giving agents a persistent, searchable memory they can write to and read from across sessions.
-
-**Built for developers who use AI agents to code.**
+A coding agent forgets your snippets, configurations and fixes when the session ends. PanClip keeps them in one local store that every session, project and agent can write to and search. It works with Claude Code, Codex, PanCode and any other MCP client.
 
 ## Key Features
 
@@ -22,19 +20,46 @@ When working with AI agents like Claude, context is lost between conversations. 
 - **Bounded Storage**: Size cap per clip, and count and age retention limits
 - **MCP 2026-07-28 and earlier**: Serves both the stateless 2026-07-28 protocol and the `initialize` handshake of earlier revisions over stdio
 
-## Installation
+## Install
 
-### For Claude Desktop Users
+You need [uv](https://docs.astral.sh/uv/). The first launch downloads PanClip and its
+dependencies, which can take a minute; run this once so your agent does not wait for it:
 
 ```bash
-# Install from GitHub
-claude mcp add panclip -- uvx --from git+https://github.com/PanStudio/panclip.git panclip
-
-# Or clone and run locally
-git clone https://github.com/PanStudio/panclip.git
-cd panclip
-claude mcp add panclip -- uv --directory "$(pwd)" run panclip
+uvx --from panclip==2.0.0 panclip --help
 ```
+
+**Claude Code**
+
+```bash
+claude plugin marketplace add PanStudio/panclip
+claude plugin install panclip@panclip
+```
+
+**Codex**
+
+```bash
+codex plugin marketplace add PanStudio/panclip
+codex plugin add panclip@panclip
+```
+
+**PanCode**, from a checkout of this repository: see the [plugin page](pancode/README.md).
+
+**Any other MCP client**
+
+```json
+{
+  "mcpServers": {
+    "panclip": {
+      "command": "uvx",
+      "args": ["--from", "panclip==2.0.0", "panclip"]
+    }
+  }
+}
+```
+
+Upgrading from 1.0.0? It kept clips in `.panclip/` under each launch directory. 2.0.0 does not
+read those stores; see the [changelog](CHANGELOG.md).
 
 ### For Development
 
@@ -47,7 +72,7 @@ uv run panclip
 
 ## Usage
 
-Once connected to Claude Desktop, the agent can:
+Once connected, ask your agent:
 
 ```text
 Store: "Save this Docker configuration for Python microservices"
@@ -89,7 +114,7 @@ no `.env` file. Put variables in the `env` block of your MCP client's server ent
 | `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `GOOGLE_API_KEY`, `COHERE_API_KEY`, `GROQ_API_KEY` | unset | Read only when cloud use is allowed |
 
 ```bash
-claude mcp add panclip --env PANCLIP_MAX_AGE_DAYS=90 -- uvx --from git+https://github.com/PanStudio/panclip.git panclip
+claude mcp add panclip --env PANCLIP_MAX_AGE_DAYS=90 -- uvx --from panclip==2.0.0 panclip
 ```
 
 ### Providers and privacy
@@ -119,7 +144,7 @@ MCP client ───stdio───> PanClip ──> LanceDB (vectors)
                               └──> LiteLLM ──> AI Provider
 ```
 
-- **MCP Protocol**: Native stdio communication with Claude
+- **MCP Protocol**: stdio, with any MCP client
 - **LanceDB**: Local vector database for semantic search
 - **LiteLLM**: Calls the selected provider; imported only when one is found
 - **Search Cache**: In-process, or Redis when configured; invalidated on every write
@@ -139,7 +164,7 @@ uv run ruff check .
 
 ## Contributing
 
-Contributions welcome! This aims to be a reference implementation for MCP servers.
+Contributions are welcome.
 
 1. Fork the repository
 2. Create your feature branch
@@ -171,3 +196,5 @@ Copyright 2025-2026 Anthony Kougkas
 - [LiteLLM](https://litellm.ai) for universal AI support
 
 Part of PanStudio. Questions: contact@pancode.dev
+
+<!-- mcp-name: io.github.PanStudio/panclip -->

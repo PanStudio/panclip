@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "panclip": {
+      "command": "uvx",
+      "args": ["--from", "panclip==2.0.0", "panclip"]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "panclip": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": ["--from", "panclip==2.0.0", "panclip"],
+      "timeoutMs": 120000,
+      "toolActionClasses": {
+        "clip_add": "execute",
+        "clip_list": "read",
+        "clip_remove": "execute",
+        "clip_search": "read",
+        "clip_stats": "read"
+      }
+    }
+  }
+}

@@ -1,6 +1,6 @@
 [project]
 name = "panclip"
-version = "1.0.0"
+version = "2.0.0"
 description = "A clipboard MCP server for you and your coding agent: save, tag and find snippets across sessions."
 readme = "README.md"
 license = "Apache-2.0"
@@ -9,7 +9,7 @@ requires-python = ">=3.10"
 authors = [
     { name = "Anthony Kougkas" }
 ]
-keywords = ["mcp", "clipboard", "ai", "claude", "model-context-protocol"]
+keywords = ["mcp", "model-context-protocol", "clipboard", "agent-memory", "claude-code", "codex", "pancode"]
 classifiers = [
     "Development Status :: 5 - Production/Stable",
     "Environment :: Console",

@@ -1,0 +1,19 @@
+{
+  "name": "panclip",
+  "version": "2.0.0",
+  "description": "A clipboard MCP server for you and your coding agent: save, tag and find snippets across sessions.",
+  "author": { "name": "Anthony Kougkas" },
+  "homepage": "https://github.com/PanStudio/panclip",
+  "repository": "https://github.com/PanStudio/panclip",
+  "license": "Apache-2.0",
+  "keywords": ["mcp", "clipboard", "agent-memory"],
+  "mcpServers": "./pancode/.mcp.json",
+  "interface": {
+    "displayName": "PanClip",
+    "shortDescription": "Save, tag and find snippets across sessions.",
+    "developerName": "PanStudio",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://github.com/PanStudio/panclip"
+  }
+}
