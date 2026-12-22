@@ -1,0 +1,39 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.PanStudio/panclip",
+  "title": "PanClip",
+  "description": "A clipboard for you and your coding agent: save, tag and find snippets across sessions.",
+  "version": "2.0.0",
+  "repository": {
+    "url": "https://github.com/PanStudio/panclip",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/PanStudio/panclip",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "panclip",
+      "version": "2.0.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "PANCLIP_DATA_DIR",
+          "description": "Absolute data directory; defaults to ~/.local/share/panclip",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "filepath"
+        },
+        {
+          "name": "PANCLIP_ALLOW_CLOUD",
+          "description": "Set to true to allow cloud AI providers; off by default",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "boolean"
+        }
+      ]
+    }
+  ]
+}

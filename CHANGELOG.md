@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 2.0.0 - 2026-12-22
 
 ### Breaking
 
@@ -29,6 +29,7 @@
 - Tool titles, annotations (`clip_remove` is destructive), input bounds, output schemas and
   server instructions.
 - Offline search ranks by shared words.
+- Plugins for Claude Code, Codex and PanCode, and `server.json` for the MCP Registry.
 
 ### Fixed
 

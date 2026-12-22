@@ -6,31 +6,11 @@ This file provides guidance to Claude Code when working with the PanClip MCP Ser
 
 PanClip gives AI agents persistent memory through intelligent clipboard management. When working with Claude, context is lost between conversations. This server solves that by providing a searchable, persistent memory that agents can write to and read from across sessions.
 
-**Current Status: Working with LM Studio Integration**
-
-## Recent Changes & Fixes
-
-### 🔧 Critical Fixes Applied
-
-1. **LiteLLM Router Model Names**: Fixed mismatch between router configuration (`universal-embedding-0`) and code calls (`universal-embedding`)
-2. **LanceDB Schema**: Updated to use 768-dimension embeddings for LM Studio compatibility
-3. **JSON Serialization**: Fixed numpy array serialization issues in storage layer
-4. **Code Quality**: Applied black formatting and resolved ruff linting issues
-5. **Test Infrastructure**: Fixed import paths and async fixture problems
-
-### ✅ Verified Working Features
-
-- MCP Protocol compliance with all 5 tools functional
-- AI integration with LM Studio (embeddings + chat completion)
-- Vector storage with LanceDB operational
-- Semantic search returning relevant results
-- Error handling and JSON serialization robust
-
 ## Quick Start
 
 ```bash
-# For Claude Desktop users
-claude mcp add panclip -- uvx --from git+https://github.com/PanStudio/panclip.git panclip
+# Claude Code
+claude plugin marketplace add PanStudio/panclip && claude plugin install panclip@panclip
 
 # For development
 git clone https://github.com/PanStudio/panclip.git
@@ -78,7 +58,7 @@ uv run black panclip/ && uv run ruff check . && PYTHONPATH=. uv run pytest
 ## Architecture
 
 ```
-Claude Desktop ──MCP stdio──> PanClip ──> LanceDB
+MCP client ──────stdio──> PanClip ──> LanceDB
                                     │
                                     └──> LiteLLM ──> AI Provider
 ```

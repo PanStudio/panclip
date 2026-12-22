@@ -1,0 +1,20 @@
+{
+  "name": "panclip",
+  "interface": {
+    "displayName": "PanClip"
+  },
+  "plugins": [
+    {
+      "name": "panclip",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
