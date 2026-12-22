@@ -1,6 +1,7 @@
 """Every manifest names the version this checkout builds, and every tool it serves."""
 
 import json
+import re
 from pathlib import Path
 
 import pytest
@@ -33,6 +34,13 @@ def test_manifests_pin_this_version():
 def test_readme_carries_the_registry_ownership_marker():
     marker = f"<!-- mcp-name: {read('server.json')['name']} -->"
     assert marker in (ROOT / "README.md").read_text(encoding="utf-8")
+
+
+def test_readme_links_work_on_pypi():
+    text = (ROOT / "README.md").read_text(encoding="utf-8")
+    targets = re.findall(r"\]\(([^)\s]+)|<img[^>]*src=\"([^\"]+)", text)
+    links = [markdown or image for markdown, image in targets]
+    assert [link for link in links if not link.startswith(("https://", "#"))] == []
 
 
 async def test_plugin_classes_every_tool(tmp_path):

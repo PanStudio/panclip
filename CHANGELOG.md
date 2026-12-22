@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.1 - 2026-12-22
+
+- README links work on PyPI. The server is unchanged from 2.0.0.
+- A release lists itself in the MCP Registry as `io.github.PanStudio/panclip`.
+
 ## 2.0.0 - 2026-12-22
 
 ### Breaking

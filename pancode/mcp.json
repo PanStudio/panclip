@@ -3,7 +3,7 @@
     "panclip": {
       "type": "stdio",
       "command": "uvx",
-      "args": ["--from", "panclip==2.0.0", "panclip"],
+      "args": ["--from", "panclip==2.0.1", "panclip"],
       "timeoutMs": 120000,
       "toolActionClasses": {
         "clip_add": "execute",
