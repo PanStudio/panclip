@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.PanStudio/panclip",
+  "name": "io.github.panmorphic/panclip",
   "title": "PanClip",
   "description": "A clipboard for you and your coding agent: save, tag and find snippets across sessions.",
   "version": "2.0.1",
   "repository": {
-    "url": "https://github.com/PanStudio/panclip",
+    "url": "https://github.com/panmorphic/panclip",
     "source": "github"
   },
-  "websiteUrl": "https://github.com/PanStudio/panclip",
+  "websiteUrl": "https://github.com/panmorphic/panclip",
   "packages": [
     {
       "registryType": "pypi",

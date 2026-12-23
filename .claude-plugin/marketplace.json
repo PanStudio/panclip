@@ -1,7 +1,7 @@
 {
   "name": "panclip",
   "owner": {
-    "name": "PanStudio"
+    "name": "Panmorphic"
   },
   "metadata": {
     "description": "A clipboard MCP server for you and your coding agent: save, tag and find snippets across sessions."
@@ -14,8 +14,8 @@
       "author": {
         "name": "Anthony Kougkas"
       },
-      "homepage": "https://github.com/PanStudio/panclip",
-      "repository": "https://github.com/PanStudio/panclip",
+      "homepage": "https://github.com/panmorphic/panclip",
+      "repository": "https://github.com/panmorphic/panclip",
       "license": "Apache-2.0",
       "category": "productivity"
     }

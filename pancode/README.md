@@ -23,5 +23,5 @@ among them, so it needs network access and can take a minute. Run
 
 ## Claude Code and Codex
 
-See the [main README](https://github.com/PanStudio/panclip#install). Codex installs the
+See the [main README](https://github.com/panmorphic/panclip#install). Codex installs the
 repository root, whose `.codex-plugin/plugin.json` points at the server declared here.

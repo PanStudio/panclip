@@ -10,10 +10,10 @@ PanClip gives AI agents persistent memory through intelligent clipboard manageme
 
 ```bash
 # Claude Code
-claude plugin marketplace add PanStudio/panclip && claude plugin install panclip@panclip
+claude plugin marketplace add panmorphic/panclip && claude plugin install panclip@panclip
 
 # For development
-git clone https://github.com/PanStudio/panclip.git
+git clone https://github.com/panmorphic/panclip.git
 cd panclip
 uv sync
 uv run panclip
@@ -107,9 +107,9 @@ PYTHONPATH=. uv run pytest panclip/tests/test_mcp.py::test_crafted_id_is_refused
 
 **Anthony Kougkas**
 - GitHub: [@akougkas](https://github.com/akougkas)
-- Issues: [github.com/PanStudio/panclip/issues](https://github.com/PanStudio/panclip/issues)
-- Security reports: [private vulnerability reporting](https://github.com/PanStudio/panclip/security/advisories/new)
-- Part of PanStudio. Questions: contact@pancode.dev
+- Issues: [github.com/panmorphic/panclip/issues](https://github.com/panmorphic/panclip/issues)
+- Security reports: [private vulnerability reporting](https://github.com/panmorphic/panclip/security/advisories/new)
+- Part of Panmorphic. Questions: contact@pancode.dev
 
 ## Notes for Claude Code
 

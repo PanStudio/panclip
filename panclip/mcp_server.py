@@ -174,7 +174,7 @@ def build_server(settings: Settings) -> PanClipServer:
         version=__version__,
         description="Persistent, searchable memory for AI agents",
         instructions=instructions(settings),
-        website_url="https://github.com/PanStudio/panclip",
+        website_url="https://github.com/panmorphic/panclip",
         log_level=settings.log_level,
         lifespan=lifespan,
         subscriptions=False,

@@ -4,7 +4,7 @@ A clipboard MCP server for you and your coding agent: save, tag and find snippet
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![MCP Protocol](https://img.shields.io/badge/MCP-2026--07--28%20%2B%20legacy-orange.svg)](https://modelcontextprotocol.io)
-[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://github.com/PanStudio/panclip/blob/main/LICENSE)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://github.com/panmorphic/panclip/blob/main/LICENSE)
 
 ## Why PanClip?
 
@@ -32,18 +32,18 @@ uvx --from panclip==2.0.1 panclip --help
 **Claude Code**
 
 ```bash
-claude plugin marketplace add PanStudio/panclip
+claude plugin marketplace add panmorphic/panclip
 claude plugin install panclip@panclip
 ```
 
 **Codex**
 
 ```bash
-codex plugin marketplace add PanStudio/panclip
+codex plugin marketplace add panmorphic/panclip
 codex plugin add panclip@panclip
 ```
 
-**PanCode**, from a checkout of this repository: see the [plugin page](https://github.com/PanStudio/panclip/blob/main/pancode/README.md).
+**PanCode**, from a checkout of this repository: see the [plugin page](https://github.com/panmorphic/panclip/blob/main/pancode/README.md).
 
 **Any other MCP client**
 
@@ -59,12 +59,12 @@ codex plugin add panclip@panclip
 ```
 
 Upgrading from 1.0.0? It kept clips in `.panclip/` under each launch directory. 2.0.0 does not
-read those stores; see the [changelog](https://github.com/PanStudio/panclip/blob/main/CHANGELOG.md).
+read those stores; see the [changelog](https://github.com/panmorphic/panclip/blob/main/CHANGELOG.md).
 
 ### For Development
 
 ```bash
-git clone https://github.com/PanStudio/panclip.git
+git clone https://github.com/panmorphic/panclip.git
 cd panclip
 uv sync
 uv run panclip
@@ -98,7 +98,7 @@ Failures are tool errors (`isError`) with a recovery hint and never repeat the a
 
 PanClip is configured by environment variables and two flags; it reads no config file and
 no `.env` file. Put variables in the `env` block of your MCP client's server entry.
-[`.env.example`](https://github.com/PanStudio/panclip/blob/main/.env.example) lists them all with their defaults.
+[`.env.example`](https://github.com/panmorphic/panclip/blob/main/.env.example) lists them all with their defaults.
 
 | Setting | Default | Meaning |
 | --- | --- | --- |
@@ -176,16 +176,16 @@ Contributions are welcome.
 
 **Anthony Kougkas**
 - GitHub: [@akougkas](https://github.com/akougkas)
-- Issues: [github.com/PanStudio/panclip/issues](https://github.com/PanStudio/panclip/issues)
-- Security reports: [private vulnerability reporting](https://github.com/PanStudio/panclip/security/advisories/new)
+- Issues: [github.com/panmorphic/panclip/issues](https://github.com/panmorphic/panclip/issues)
+- Security reports: [private vulnerability reporting](https://github.com/panmorphic/panclip/security/advisories/new)
 
 ## Citing
 
-To cite PanClip in your work, use GitHub's **Cite this repository** button on [the repository page](https://github.com/PanStudio/panclip). It gives APA and BibTeX entries from the repository's `CITATION.cff`.
+To cite PanClip in your work, use GitHub's **Cite this repository** button on [the repository page](https://github.com/panmorphic/panclip). It gives APA and BibTeX entries from the repository's `CITATION.cff`.
 
 ## License
 
-Apache License 2.0. See [LICENSE](https://github.com/PanStudio/panclip/blob/main/LICENSE) and [NOTICE](https://github.com/PanStudio/panclip/blob/main/NOTICE).
+Apache License 2.0. See [LICENSE](https://github.com/panmorphic/panclip/blob/main/LICENSE) and [NOTICE](https://github.com/panmorphic/panclip/blob/main/NOTICE).
 
 Copyright 2025-2026 Anthony Kougkas
 
@@ -195,6 +195,6 @@ Copyright 2025-2026 Anthony Kougkas
 - [LanceDB](https://lancedb.com) for vector storage
 - [LiteLLM](https://litellm.ai) for universal AI support
 
-Part of PanStudio. Questions: contact@pancode.dev
+Part of Panmorphic. Questions: contact@pancode.dev
 
-<!-- mcp-name: io.github.PanStudio/panclip -->
+<!-- mcp-name: io.github.panmorphic/panclip -->
