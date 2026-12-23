@@ -10,13 +10,13 @@ authors:
     orcid: "https://orcid.org/0000-0003-3943-663X"
     affiliation: PanStudio
   - name: PanStudio
-    website: "https://github.com/PanStudio"
+    website: "https://github.com/panmorphic"
 contact:
   - family-names: Kougkas
     given-names: Anthony
     orcid: "https://orcid.org/0000-0003-3943-663X"
     affiliation: PanStudio
-repository-code: "https://github.com/PanStudio/panclip"
+repository-code: "https://github.com/panmorphic/panclip"
 url: "https://pypi.org/project/panclip/"
 license: Apache-2.0
 version: "2.0.1"

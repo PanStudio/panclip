@@ -36,9 +36,9 @@ dependencies = [
 panclip = "panclip.mcp_server:main"
 
 [project.urls]
-Homepage = "https://github.com/PanStudio/panclip"
-Repository = "https://github.com/PanStudio/panclip.git"
-Issues = "https://github.com/PanStudio/panclip/issues"
+Homepage = "https://github.com/panmorphic/panclip"
+Repository = "https://github.com/panmorphic/panclip.git"
+Issues = "https://github.com/panmorphic/panclip/issues"
 
 [build-system]
 requires = ["hatchling>=1.27"]

@@ -1,6 +1,6 @@
 name: List in the MCP Registry
 
-# Publishes server.json under the PanStudio namespace with GitHub OIDC, so no
+# Publishes server.json under the panmorphic namespace with GitHub OIDC, so no
 # token is stored. The registry reads the ownership marker from the README on
 # PyPI, so the version in server.json must be on PyPI first.
 on:
