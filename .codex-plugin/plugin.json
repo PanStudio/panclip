@@ -11,7 +11,7 @@
   "interface": {
     "displayName": "PanClip",
     "shortDescription": "Save, tag and find snippets across sessions.",
-    "developerName": "PanStudio",
+    "developerName": "Panmorphic",
     "category": "Productivity",
     "capabilities": ["Read", "Write"],
     "websiteURL": "https://github.com/panmorphic/panclip"

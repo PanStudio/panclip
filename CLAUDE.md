@@ -109,7 +109,7 @@ PYTHONPATH=. uv run pytest panclip/tests/test_mcp.py::test_crafted_id_is_refused
 - GitHub: [@akougkas](https://github.com/akougkas)
 - Issues: [github.com/panmorphic/panclip/issues](https://github.com/panmorphic/panclip/issues)
 - Security reports: [private vulnerability reporting](https://github.com/panmorphic/panclip/security/advisories/new)
-- Part of PanStudio. Questions: contact@pancode.dev
+- Part of Panmorphic. Questions: contact@pancode.dev
 
 ## Notes for Claude Code
 

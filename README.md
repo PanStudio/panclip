@@ -195,6 +195,6 @@ Copyright 2025-2026 Anthony Kougkas
 - [LanceDB](https://lancedb.com) for vector storage
 - [LiteLLM](https://litellm.ai) for universal AI support
 
-Part of PanStudio. Questions: contact@pancode.dev
+Part of Panmorphic. Questions: contact@pancode.dev
 
 <!-- mcp-name: io.github.panmorphic/panclip -->
