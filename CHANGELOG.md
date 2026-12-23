@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.2 - 2026-12-23
+
+- PanClip is now at <https://github.com/panmorphic/panclip>, and its MCP Registry name is
+  `io.github.panmorphic/panclip`. The PyPI name and the server are unchanged. If you installed
+  the plugin from `PanStudio/panclip`, remove that marketplace and add `panmorphic/panclip`.
+
 ## 2.0.1 - 2026-12-22
 
 - README links work on PyPI. The server is unchanged from 2.0.0.

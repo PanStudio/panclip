@@ -1,7 +1,7 @@
 # PanClip Agent Plugin
 
 This directory is PanClip's Agent Plugin. It declares one MCP server, started as
-`uvx --from panclip==2.0.1 panclip`, and holds no code. `mcp.json` carries PanCode's
+`uvx --from panclip==2.0.2 panclip`, and holds no code. `mcp.json` carries PanCode's
 policy fields; `.mcp.json` declares the same server for Claude Code and Codex.
 
 ## Install in PanCode
@@ -19,7 +19,7 @@ pancode mcp trust panclip --surface   # approves the tools it serves
 
 The first launch downloads the package and its dependencies, LanceDB and PyArrow
 among them, so it needs network access and can take a minute. Run
-`uvx --from panclip==2.0.1 panclip --help` once to do that ahead of time.
+`uvx --from panclip==2.0.2 panclip --help` once to do that ahead of time.
 
 ## Claude Code and Codex
 
