@@ -3,7 +3,7 @@
   "name": "io.github.panmorphic/panclip",
   "title": "PanClip",
   "description": "A clipboard for you and your coding agent: save, tag and find snippets across sessions.",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "repository": {
     "url": "https://github.com/panmorphic/panclip",
     "source": "github"
@@ -13,7 +13,7 @@
     {
       "registryType": "pypi",
       "identifier": "panclip",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "runtimeHint": "uvx",
       "transport": {
         "type": "stdio"

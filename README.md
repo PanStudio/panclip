@@ -26,7 +26,7 @@ You need [uv](https://docs.astral.sh/uv/). The first launch downloads PanClip an
 dependencies, which can take a minute; run this once so your agent does not wait for it:
 
 ```bash
-uvx --from panclip==2.0.1 panclip --help
+uvx --from panclip==2.0.2 panclip --help
 ```
 
 **Claude Code**
@@ -52,7 +52,7 @@ codex plugin add panclip@panclip
   "mcpServers": {
     "panclip": {
       "command": "uvx",
-      "args": ["--from", "panclip==2.0.1", "panclip"]
+      "args": ["--from", "panclip==2.0.2", "panclip"]
     }
   }
 }
@@ -114,7 +114,7 @@ no `.env` file. Put variables in the `env` block of your MCP client's server ent
 | `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `GOOGLE_API_KEY`, `COHERE_API_KEY`, `GROQ_API_KEY` | unset | Read only when cloud use is allowed |
 
 ```bash
-claude mcp add panclip --env PANCLIP_MAX_AGE_DAYS=90 -- uvx --from panclip==2.0.1 panclip
+claude mcp add panclip --env PANCLIP_MAX_AGE_DAYS=90 -- uvx --from panclip==2.0.2 panclip
 ```
 
 ### Providers and privacy

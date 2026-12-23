@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "panclip",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "A clipboard MCP server for you and your coding agent: save, tag and find snippets across sessions.",
   "author": { "name": "Anthony Kougkas" },
   "homepage": "https://github.com/panmorphic/panclip",
